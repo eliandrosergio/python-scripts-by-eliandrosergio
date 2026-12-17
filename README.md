@@ -4,9 +4,7 @@ Coleção pessoal de scripts Python, organizados por pasta. Cada script tem sua 
 
 ## Scripts
 
-| Pasta | Descrição |
-|---|---|
-| [`salvar-site/`](./salvar-site/) | Baixa um site localmente com `wget` e gera um `indice.html` com as páginas na ordem do menu. |
+Cada pasta neste repositório (exceto arquivos na raiz) é um script independente. Consulte o `README.md` dentro de cada pasta para ver o que o script faz, dependências e como usar.
 
 ## Estrutura
 
@@ -23,4 +21,3 @@ Coleção pessoal de scripts Python, organizados por pasta. Cada script tem sua 
 1. Crie uma pasta com nome descritivo (kebab-case).
 2. Coloque o script dentro da pasta.
 3. Adicione um `README.md` na pasta do script (o que faz, dependências, uso).
-4. Inclua o script na tabela acima.
